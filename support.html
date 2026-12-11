@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Support · RemoteTerminal</title>
+<style>
+:root{color-scheme:light dark;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.7}
+body{margin:0;background:#f4f7f6;color:#172a24}
+main{max-width:800px;margin:auto;padding:40px 22px 64px}
+nav{display:flex;gap:20px;flex-wrap:wrap;margin-bottom:32px}a{color:#086b50;text-underline-offset:3px}
+h1{font-size:2.2rem;line-height:1.2}h2{margin-top:30px;line-height:1.35}h3{margin-top:24px}
+section{padding-top:12px;margin-top:28px;border-top:1px solid #cbd9d3}
+code{overflow-wrap:anywhere}li{margin:8px 0}.date{color:#52675e}
+@media(prefers-color-scheme:dark){body{background:#101916;color:#e7f0eb}a{color:#70ddb7}.date{color:#b3c9be}section{border-color:#34493e}}
+</style>
+</head>
+<body><main>
+<nav aria-label="Site navigation"><a href="index.html">Home / 首页</a><a href="support.html">Support / 支持</a><a href="privacy.html">Privacy / 隐私</a><a href="https://github.com/doskey75506/RemoteTerminal-pages">GitHub</a></nav>
+
+<h1>RemoteTerminal Support</h1>
+<p>SSH and Telnet terminal access with graphical file transfers for iPhone and iPad.</p>
+<p><a href="#chinese">中文使用支持</a></p>
+<section aria-label="English support" lang="en">
+<h2>Connect to a server</h2>
+<ol>
+<li>Choose SSH or Telnet and enter the server address, port and username. SSH defaults to port 22 and Telnet to port 23.</li>
+<li>Enter your password. Save a named connection to reuse it, or choose a recent connection. Enable Remember Password to store credentials in the device Keychain.</li>
+<li>For SSH, verify the host key fingerprint with your server administrator before trusting it.</li>
+<li>Tap Connect. Tap the terminal screen to type, or open the file tab to browse and transfer files.</li>
+</ol>
+<h2>Transfer files</h2>
+<p>The remote browser opens the login home directory. Type a path to navigate directly, or turn on Show Hidden Files and Folders. Select a local folder with the folder picker, select files, then choose Upload or Download. On iPad in landscape, both sides appear together.</p>
+<p>SSH uses SFTP by default and also supports legacy SCP. A Telnet profile needs a separately configured SFTP or FTP service for file transfers. Telnet and FTP send data in plaintext.</p>
+<h2>Troubleshooting</h2>
+<ul>
+<li><strong>Connection refused</strong> — Check the address, port and whether the server is running SSH or Telnet. For a Mac server, enable Remote Login under System Settings → General → Sharing.</li>
+<li><strong>Authentication failed</strong> — Check the server username, password and password authentication settings.</li>
+<li><strong>Host key changed</strong> — Contact the server administrator to verify the change.</li>
+<li><strong>Local folder is empty</strong> — Use the folder button or Browse Device / iCloud Folders to choose a folder through the system Files interface. Allow access when prompted.</li>
+<li><strong>Permission denied during transfer</strong> — Choose a destination that the server account can write to and confirm the file service is enabled.</li>
+<li><strong>Blank terminal</strong> — Reconnect and check for a terminal loading error. Include that error when reporting the issue.</li>
+<li><strong>Tailscale name cannot be resolved</strong> — Connect the device to your Tailscale network and verify DNS and access to the remote device.</li>
+</ul>
+<p>Use the globe button to switch between English and Simplified Chinese. The initial language is chosen from the system language.</p>
+<h2>Contact support</h2>
+<p>Open a GitHub issue with your device model, iOS version, app version, connection protocol, error text and reproduction steps. Remove passwords, private keys, access tokens and sensitive host details before posting. GitHub issues are public.</p>
+<p><a href="https://github.com/doskey75506/RemoteTerminal-pages/issues">Report an issue or request help</a></p>
+</section>
+<section id="chinese" lang="zh-Hans">
+<h2>中文使用支持</h2>
+<p>RemoteTerminal 适用于 iOS 15.0 及以上的 iPhone 和 iPad，支持 SSH、Telnet、图形文件传输和中英文界面。</p>
+<h3>连接和文件传输</h3>
+<p>选择连接协议，填写主机、端口、用户名和密码。SSH 默认端口为 22，Telnet 为 23。连接可命名保存，也可从最近连接中选取。勾选“记住密码”后，凭据保存在设备钥匙串中。首次 SSH 连接请向服务器管理员核对主机密钥指纹。</p>
+<p>点终端区域输入命令，或进入文件页。远端默认从登录主目录开始，支持输入路径和显示隐藏项。本地通过文件夹按钮选择设备或 iCloud 中的文件夹。选中文件后可上传或下载，iPad 横屏并排显示两侧。</p>
+<p>SSH 默认使用 SFTP，也可选择传统 SCP。Telnet 连接需另配 SFTP 或 FTP 文件服务。Telnet 和 FTP 以明文传输数据。</p>
+<h3>常见问题</h3>
+<ul>
+<li>连接被拒绝时，检查主机、端口和远端服务。连接 Mac 时，可在“系统设置 → 通用 → 共享”开启“远程登录”。</li>
+<li>认证失败时，检查远端用户名、密码及服务器的密码登录设置。</li>
+<li>主机密钥变更时，请先联系服务器管理员核实。</li>
+<li>本地目录为空时，点击文件夹按钮或浏览设备 / iCloud 文件夹入口，通过系统“文件”界面选择文件夹并授予访问权限。</li>
+<li>传输权限不足时，检查目标路径的写入权限和远端文件服务配置。</li>
+<li>终端空白时，重新连接并查看加载错误。反馈时附上错误文字。</li>
+<li>Tailscale 名称解析失败时，检查设备的 Tailscale 连接、DNS 和远端访问权限。</li>
+</ul>
+<p>右上角地球按钮可切换中文和 English，首次默认值根据系统语言确定。</p>
+<h3>联系支持</h3>
+<p>请通过 GitHub Issues 提供设备型号、iOS 版本、App 版本、连接协议、错误信息和复现步骤。提交前移除密码、私钥、访问令牌和敏感主机信息，Issues 内容为公开信息。</p>
+<p><a href="https://github.com/doskey75506/RemoteTerminal-pages/issues">反馈问题或获取帮助</a></p>
+</section>
+
+</main></body>
+</html>
